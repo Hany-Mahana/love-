@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#160b2c">
+  <title>حكايتنا ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="webLock" class="web-lock">
+    <div class="web-lock-card">
+      <img
+        class="web-lock-photo"
+        src="images/lock-cover.jpg"
+        alt="صورتنا"
+      >
+      <h2>جاهزه</h2>
+      <p> ❤️ كل الي هنا هيفضل بيني وبينك طول العمر</p>
+
+      <input
+        id="secretInput"
+        type="password"
+        autocomplete="off"
+        placeholder="Love || الباسورد"
+      >
+
+      <button class="unlock-button" id="unlockBtn">
+         يلا افتحي بسرعه 😂❤️
+      </button>
+    </div>
+  </div>
+
+  <div id="loader" class="loader">
+    <div class="loader-heart">♥</div>
+    <p>ثواني ي روحي ❤️<span class="dots"></span></p>
+  </div>
+
+  <div class="hearts-bg" id="heartsBg"></div>
+
+  <main id="site" class="site hidden">
+
+    <section class="welcome" id="welcome">
+      <div class="welcome-photo">
+        <img src="images/cover.jpg" alt="صورتنا"
+             onerror="this.style.display='none'">
+        <div class="photo-shade"></div>
+
+        <div class="welcome-content">
+          <span class="mini-pill" >  ❤️بحبك          ❤️</span>
+          <h1 id="heroName">SARA</h1>
+          <p>يوم ما عرفنا بعض كان يوم ولادي ❤️</p>
+        </div>
+      </div>
+
+      <button class="main-btn" id="enterBtn">
+        أول مرة اتقابلنا ❤️
+      </button>
+    </section>
+
+    <section class="content" id="content">
+
+      <div class="date-pill" id="datePill">2021-04-04</div>
+
+      <h2 class="section-title">بداية عمري معاكي ❤️</h2>
+      <p class="sub-title">
+        من يوم ما دخلتي حياتي وكل حاجة بقت أحلى
+      </p>
+
+      <div class="counter">
+        <div class="counter-item">
+          <strong id="years">0</strong>
+          <span>سنة</span>
+        </div>
+
+        <div class="counter-item">
+          <strong id="months">0</strong>
+          <span>شهر</span>
+        </div>
+
+        <div class="counter-item">
+          <strong id="days">0</strong>
+          <span>يوم</span>
+        </div>
+
+        <div class="counter-item">
+          <strong id="hours">0</strong>
+          <span>ساعة</span>
+        </div>
+
+        <div class="counter-item">
+          <strong id="minutes">0</strong>
+          <span>دقيقة</span>
+        </div>
+
+        <div class="counter-item">
+          <strong id="seconds">0</strong>
+          <span>ثانية</span>
+        </div>
+      </div>
+
+      <p class="wait-line">
+        اقفي هنا شوية متجريش 😂❤️
+      </p>
+
+      <div class="love-actions">
+        <button data-message="بحبك قد كل لحظة حلوة عشناها، وقد كل لحظة جاية مستنيها معاكي ❤️">
+          ❤️ بحبك
+        </button>
+
+        <button data-message="بموت في ضحكتك وفي كل تفصيلة صغيرة فيكي ✨">
+          ✨ بموت فيكي
+        </button>
+
+        <button data-message="بعشقك، وعايز أفضل أختارك كل يوم 🔒">
+          🔒 بعشقك
+        </button>
+      </div>
+
+      <h2 class="section-title">
+        دوسي على الكروت 😉❤️
+      </h2>
+
+      <div class="cards-grid">
+
+        <button class="memory-card"
+          data-message="أول كارت اهوووو ❤️ كل ذكرى معاكي ليها مكان خاص عندي.">
+          <span class="memory-card-inner">
+            <span class="card-face card-front">
+              <span class="card-heart">♡</span>
+              <b>أول كارت اهوووو</b>
+            </span>
+            <span class="card-face card-back">
+              <span> محبتش</span>
+            </span>
+          </span>
+        </button>
+
+        <button class="memory-card"
+          data-message="التاني ❤️ وجودك في حياتي أحلى صدفة وأجمل حكاية.">
+          <span class="memory-card-inner">
+            <span class="card-face card-front">
+              <span class="card-heart">♡</span>
+              <b>التاني</b>
+            </span>
+            <span class="card-face card-back">
+              <span>ولا بحب</span>
+            </span>
+          </span>
+        </button>
+
+        <button class="memory-card"
+          data-message="التالت ❤️ مهما الأيام تتغير، إنتي أجمل حاجة ثابتة.">
+          <span class="memory-card-inner">
+            <span class="card-face card-front">
+              <span class="card-heart">♡</span>
+              <b>التالت</b>
+            </span>
+            <span class="card-face card-back">
+              <span>ولا هحب حد </span>
+            </span>
+          </span>
+        </button>
+
+        <button class="memory-card"
+          data-message="الرابع ❤️ لسه عندي معاكي ذكريات كتير نفسي نعيشها.">
+          <span class="memory-card-inner">
+            <span class="card-face card-front">
+              <span class="card-heart">♡</span>
+              <b>الرابع</b>
+            </span>
+            <span class="card-face card-back">
+              <span>زي ما حبيتك يا اجمل حاجه ف حياتي❤️</span>
+            </span>
+          </span>
+        </button>
+
+      </div>
+      <!-- كارت الذكرى الكبير -->
+    <section class="final-memory">
+
+        <div class="final-memory-image">
+     <img src="images/final-photo.jpg"
+          alt="بحبك"
+            onerror="this.style.display='none'">
+      </div>
+
+     <h3>بحبك ❤️</h3>
+
+    </section>
+
+      <footer class="site-footer">
+     <span>♥</span>
+      Designed with love by Art.club
+     </footer>
+
+      <h2 class="section-title">
+        حياتي بتفاصيلها هنا 👇
+      </h2>
+
+      <div class="gallery">
+
+        <figure>
+          <img src="images/memory-1.jpg" alt="ذكرى 1">
+          <figcaption>أحلى ذكرى ❤️</figcaption>
+        </figure>
+
+        <figure>
+          <img src="images/memory-2.jpg" alt="ذكرى 2">
+          <figcaption>ضحكتك بالدنيا</figcaption>
+        </figure>
+
+        <figure>
+          <img src="images/memory-3.jpg" alt="ذكرى 3">
+          <figcaption>كل صورة حكاية</figcaption>
+        </figure>
+
+        <figure>
+          <img src="images/memory-4.jpg" alt="ذكرى 4">
+          <figcaption>والجاي أحلى</figcaption>
+        </figure>
+
+      </div>
+
+      <p class="end-note">
+        بحبك النهارده وبكره وكل يوم ❤️
+      </p>
+
+      <button class="final-message-button" data-message="">
+        لسه مخلصتش دوسي هنا ❤️😂🙋
+      </button>
+
+    </section>
+    </main>
+     <!-- شاشة الانتظار -->
+  <div class="waiting-screen hidden" id="waitingScreen">
+
+   <div class="waiting-content">
+
+     <div class="waiting-heart">
+      <span>♥</span>
+     </div>
+
+    <h2>ثواني يا روحي معلش ❤️😂✨</h2>
+
+    <div class="waiting-dots">
+      <span></span>
+       <span></span>
+       <span></span>
+     </div>
+
+    </div>
+
+  </div>
+
+
+
+  <!-- نافذة الرسائل -->
+  <div class="modal hidden" id="messageModal">
+
+    <div class="modal-card">
+
+      <button class="close-x" id="closeX">×</button>
+
+      <div class="envelope">✉</div>
+
+      <h3 id="modalName">سارة</h3>
+
+      <p id="modalText"></p>
+
+      <button class="small-btn" id="closeModal">
+        إغلاق
+      </button>
+
+    </div>
+  </div>
+
+  <!-- مشغل الموسيقى -->
+  <div class="music-player">
+
+    <img src="images/music-cover.jpg"
+         alt="غلاف الأغنية"
+         onerror="this.style.display='none'">
+
+    <div class="music-info">
+      <b>أغنيتنا ❤️</b>
+      <small id="musicStatus">هتبدأ بعد 5 ثواني...</small>
+
+      <div class="progress">
+        <span id="progressBar"></span>
+      </div>
+    </div>
+
+    <button id="musicToggle" aria-label="تشغيل أو إيقاف">
+      ▶
+    </button>
+
+    <audio id="song"
+           src="muisc.mp3"
+           preload="auto">
+    </audio>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
