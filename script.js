@@ -284,11 +284,11 @@ $("unlockBtn").addEventListener("click", () => {
 
     $("webLock").classList.add("hidden");
     statusText.textContent = "هتبدأ بعد 5 ثواني...";
-    setTimeout(playSong, 5000);
 
     showWaitingThen(() => {
       $("site").classList.remove("hidden");
       window.scrollTo({ top: 0, behavior: "smooth" });
+      setTimeout(playSong, 5000);
     });
 
   } else {
